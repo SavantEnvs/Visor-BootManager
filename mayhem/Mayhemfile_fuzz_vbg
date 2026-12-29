@@ -1,0 +1,9 @@
+project: savantenvs/Visor-BootManager
+target: fuzz_vbg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vbg/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vbg
+    libfuzzer: true
+    timeout: 10
